@@ -1,0 +1,4 @@
+#!/bin/bash
+# Snap - Simple version control system in Java
+# Usage: ./snap <command> [args...]
+java -jar snap.jar "$@"
